@@ -23,11 +23,8 @@ int main()
     buffer[11] = '\0';
 
     printf("File Content: %s\n", buffer);
-
     printf("Process ID: %d\n", getpid());
-
     printf("User ID: %d\n", getuid());
-
     printf("Group ID: %d\n", getgid());
 
     close(fd);
