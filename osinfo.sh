@@ -7,7 +7,6 @@ cat /etc/os-release
 
 echo ""
 echo "===== KERNEL INFORMATION ====="
-
 echo "Kernel Version:"
 uname -r
 
@@ -17,7 +16,6 @@ uname -v
 
 echo ""
 echo "===== SYSTEM INFORMATION ====="
-
 echo "System Architecture:"
 uname -m
 
